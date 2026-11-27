@@ -11,7 +11,7 @@ sessions:
   - { title: "Web Exploitation",                file: "05_web_exploitation",              lab: "web",             released: true, cheatsheet: true }
   - { title: "Public Exploits",                 file: "06_public_exploits",               lab: "public-exploits", released: true, cheatsheet: true }
   - { title: "Attacking Passwords",             file: "07_attacking_passwords",           lab: "passwords",       released: true, cheatsheet: true }
-  - { title: "Linux Privilege Escalation",      file: "08_linux_privilege_escalation",    lab: "lpe",             released: false, cheatsheet: true }
+  - { title: "Linux Privilege Escalation",      file: "08_linux_privilege_escalation",    lab: "lpe",             released: true, cheatsheet: true }
   - { title: "Pivoting",                        file: "09_pivoting",                      lab: "pivoting",        released: false, cheatsheet: true }
 ---
 Winter term 2026/27 at University of Bonn.

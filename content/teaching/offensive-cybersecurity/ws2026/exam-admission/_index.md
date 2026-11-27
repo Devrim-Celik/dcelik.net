@@ -16,7 +16,7 @@ Most submissions are a single lab. Two are exceptions: the Web lab is large, so 
 | 2 | Web, part 1 | file inclusion, file upload | `web` | 25 Nov 2026 |
 | 3 | Web, part 2 | command injection, SQL injection | `web` | 9 Dec 2026 |
 | 4 | Public Exploits + Passwords | both labs | `public-exploits`, `passwords` | 23 Dec 2026 |
-| 5 | LPE | Linux privilege escalation | *not yet released* | 13 Jan 2027 |
+| 5 | LPE | Linux privilege escalation | `lpe` | 13 Jan 2027 |
 | 6 | Pivoting | pivoting | *not yet released* | 20 Jan 2027 |
 
 All deadlines are **23:55** on the stated day. You complete **any 5 of these 6** for admission.
