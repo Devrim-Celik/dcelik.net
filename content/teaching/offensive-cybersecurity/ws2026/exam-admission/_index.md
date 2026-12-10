@@ -17,7 +17,7 @@ Most submissions are a single lab. Two are exceptions: the Web lab is large, so 
 | 3 | Web, part 2 | command injection, SQL injection | `web` | 9 Dec 2026 |
 | 4 | Public Exploits + Passwords | both labs | `public-exploits`, `passwords` | 23 Dec 2026 |
 | 5 | LPE | Linux privilege escalation | `lpe` | 13 Jan 2027 |
-| 6 | Pivoting | pivoting | *not yet released* | 20 Jan 2027 |
+| 6 | Pivoting | pivoting | `pivoting` | 20 Jan 2027 |
 
 All deadlines are **23:55** on the stated day. You complete **any 5 of these 6** for admission.
 
@@ -57,7 +57,7 @@ Follow the lab assistant's order where you can. You can work on the objectives i
 - Full sentences, English or German. Short bullet points are fine where they stay readable.
 - Every command in a code block, with its output directly below it. Mark commands with `$` so command and output are easy to tell apart.
 - Trim the output to the lines that matter, and use `...` for cut parts. Never retype, reconstruct or annotate output inside a code block; point to the important line in the text instead.
-- For web labs, copy the relevant requests and responses from Burp as text into code blocks (in Repeater: select the raw request or response and copy it). Trim them to the lines that matter, for example the request line, the changed parameters, and the part of the response with the result. No screenshots.
+- For web labs, show the relevant requests and responses as text in code blocks, with whatever tool you used. That can be a `curl` command with its output, or the raw request and response copied from Burp (in Repeater, select the raw request or response and copy it). Trim them to the lines that matter, for example the request line, the changed parameters, and the part of the response with the result. No screenshots.
 - A writeup without code blocks or without output does not pass Presentation.
 
 Two examples written to these rules:
