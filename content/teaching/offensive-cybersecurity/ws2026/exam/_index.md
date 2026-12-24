@@ -19,7 +19,7 @@ There are two sittings. You take the first; the second (*Nachschreibeklausur*) i
 Work through it under exam-like conditions to get a feel for the three question types below.
 
 ## Relevant boxes
-The practical boxes we work through in the tutor sessions are exam relevant. You should understand how each one is solved: the full path and why each step works, not memorising flags or exact commands. The technical analysis part below draws on exactly this kind of reasoning.
+The practical boxes we work through during the semester are exam relevant. You should understand how each one is solved: the full path and why each step works, not memorising flags or exact commands. The technical analysis part below draws on exactly this kind of reasoning.
 
 Current list:
 
