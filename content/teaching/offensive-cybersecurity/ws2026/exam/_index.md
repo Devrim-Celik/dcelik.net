@@ -18,6 +18,18 @@ There are two sittings. You take the first; the second (*Nachschreibeklausur*) i
 
 Work through it under exam-like conditions to get a feel for the three question types below.
 
+## Relevant boxes
+The practical boxes we work through in the tutor sessions are exam relevant. You should understand how each one is solved: the full path and why each step works, not memorising flags or exact commands. The technical analysis part below draws on exactly this kind of reasoning.
+
+Current list:
+
+- [Cheese CTF](https://tryhackme.com/room/cheesectfv10): relevant from the initial foothold onward. The path up to the foothold (sqlmap and the PHP chain) is outside the course material.
+- [Kenobi](https://tryhackme.com/room/kenobi)
+- [RootMe](https://tryhackme.com/room/rrootme)
+- [Pickle Rick](https://tryhackme.com/room/picklerick)
+
+Further boxes become relevant as they are released: three custom boot2root boxes and additional TryHackMe boxes. This list is updated when they are announced.
+
 ## Format
 The exam is written (on paper) and split into three parts.
 
